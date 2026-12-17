@@ -1,0 +1,7 @@
+[Unit]
+Description=Проверка здоровья сайта по расписанию
+[Timer]
+OnCalendar=*:*:0/30
+AccuracySec=1s
+[Install]
+WantedBy=timers.target
