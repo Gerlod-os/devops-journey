@@ -1,7 +1,7 @@
 [Unit]
-Description= Проверка здоровья сайта
+Description=Healthcheck URLа
 [Service]
-DinamicUser=yes
+DynamicUser=yes
 Type=oneshot
 ExecStart=/usr/local/bin/healthcheck.sh http://127.0.0.1
 
